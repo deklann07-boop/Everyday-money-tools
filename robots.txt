@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Sitemap: https://everyday-money-tools.onrender.com/sitemap.xml
+Disallow: /trade-tools/
+Disallow: /drive-tools/
